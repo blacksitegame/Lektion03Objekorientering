@@ -1,0 +1,16 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Lektion03Objekorientering", "Lektion03Objekorientering\Lektion03Objekorientering.csproj", "{6AECE3F7-6C28-4866-B895-CFFF4E54ABDD}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{6AECE3F7-6C28-4866-B895-CFFF4E54ABDD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6AECE3F7-6C28-4866-B895-CFFF4E54ABDD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6AECE3F7-6C28-4866-B895-CFFF4E54ABDD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6AECE3F7-6C28-4866-B895-CFFF4E54ABDD}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
